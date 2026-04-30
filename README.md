@@ -1,6 +1,6 @@
 # 🧠 API de Tarefas
 
-API backend desenvolvida com Flask e SQLite para gerenciamento de tarefas.
+API backend desenvolvida com Flask e SQLite para gerenciamento de tarefas com suporte a filtros, paginação e cálculo de tempo de conclusão.
 
 ---
 
