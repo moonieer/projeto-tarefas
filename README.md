@@ -28,4 +28,4 @@ API backend desenvolvida com Flask e SQLite para gerenciamento de tarefas.
 1. Clone o repositório
 
 ```bash
-git clone LINK_DO_SEU_REPOSITORIO
+git clone https://github.com/moonieer/projeto-tarefas.git
